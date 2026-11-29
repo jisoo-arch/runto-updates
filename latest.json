@@ -1,5 +1,5 @@
 {
-    "version":  "1.25.22",
-    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.22/E.exe",
-    "notes":  "优化账号备注的可修改性提示：账号已有备注时，在备注后显式显示「修改备注」入口，点击即可编辑；无备注时仍显示「设置备注」"
+    "version":  "1.25.26",
+    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.26/E.exe",
+    "notes":  "优化账号分组树：平台图标放大到 36px 并延伸覆盖备注行、居中于帐号节点；分组树加宽到 260px，昵称可单行完整显示不再换行或截断；节点高度压缩到 50px"
 }
