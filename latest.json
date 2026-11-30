@@ -1,5 +1,5 @@
 {
-    "version":  "1.25.26",
-    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.26/E.exe",
-    "notes":  "优化账号分组树：平台图标放大到 36px 并延伸覆盖备注行、居中于帐号节点；分组树加宽到 260px，昵称可单行完整显示不再换行或截断；节点高度压缩到 50px"
+    "version":  "1.25.29",
+    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.29/E.exe",
+    "notes":  "修复窗口控制：最大化按钮图标随窗口状态切换（最大化/还原），标题栏整条可拖动（此前只有左侧图标区能拖），双击标题栏空白处即可最大化/还原；同时放大账号分组树平台图标至 36px 并覆盖备注行"
 }
