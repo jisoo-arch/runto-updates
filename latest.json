@@ -1,5 +1,5 @@
 {
-    "version":  "1.25.29",
-    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.29/E.exe",
-    "notes":  "修复窗口控制：最大化按钮图标随窗口状态切换（最大化/还原），标题栏整条可拖动（此前只有左侧图标区能拖），双击标题栏空白处即可最大化/还原；同时放大账号分组树平台图标至 36px 并覆盖备注行"
+    "version":  "1.25.39",
+    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.39/E.exe",
+    "notes":  "修复微信公众号登录窗空白；视频号登录与昵称抓取（改用普通浏览器UA、扫码后自动加号、点开账号不再重复扫码）；账号管理表格排版优化；拦截bytedance等自定义协议外跳避免系统弹窗；修复退出不彻底与缩小后无法恢复主窗口"
 }
