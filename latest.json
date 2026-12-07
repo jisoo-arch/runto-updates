@@ -1,5 +1,5 @@
 {
-    "version":  "1.25.39",
-    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.39/E.exe",
-    "notes":  "修复微信公众号登录窗空白；视频号登录与昵称抓取（改用普通浏览器UA、扫码后自动加号、点开账号不再重复扫码）；账号管理表格排版优化；拦截bytedance等自定义协议外跳避免系统弹窗；修复退出不彻底与缩小后无法恢复主窗口"
+    "version":  "1.25.45",
+    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.45/E.exe",
+    "notes":  "采集提速与启动流程优化：账号并发采集、修复空列表卡顿；启动改为一次性昵称检测并只采最近7天，完成后后台回补历史并支持断点续采；数据页刷新与昵称同步解耦；修复启动后长时间显示正在采集中；更新安装保留桌面图标原位并自动启动"
 }
