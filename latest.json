@@ -1,5 +1,5 @@
 {
-    "version":  "1.25.45",
-    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.45/E.exe",
-    "notes":  "采集提速与启动流程优化：账号并发采集、修复空列表卡顿；启动改为一次性昵称检测并只采最近7天，完成后后台回补历史并支持断点续采；数据页刷新与昵称同步解耦；修复启动后长时间显示正在采集中；更新安装保留桌面图标原位并自动启动"
+    "version":  "1.25.49",
+    "url":  "https://github.com/jisoo-arch/runto-updates/releases/download/v1.25.49/E.exe",
+    "notes":  "账号昵称同步改为统一数据变更总线，所有页面自动跟随更新；抖音昵称抓取修复（精确匹配优先、排除简介/抖音号、支持纯数字昵称）"
 }
